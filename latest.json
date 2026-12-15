@@ -1,10 +1,38 @@
 {
-  "last_updated": "2026-12-15T11:58:04.867683Z",
-  "total_contests": 0,
-  "eligible_contests": 0,
+  "last_updated": "2026-12-15T12:07:06.686918Z",
+  "total_contests": 3,
+  "eligible_contests": 3,
   "keyword_discovery_count": 0,
-  "seed_site_count": 0,
-  "contests": [],
+  "seed_site_count": 3,
+  "contests": [
+    {
+      "name": "Win 1 of 130 Vaseline prize packs valued at $80",
+      "sponsor": "Vaselinebrandca",
+      "prize": "Vaseline prize packs valued at $80",
+      "close_date": "December 14, 2026",
+      "url": "https://www.instagram.com/vaselinebrandca/reel/DgadwW8xz80/",
+      "source_type": "seed",
+      "discovered": "2026-12-15 17:06:57"
+    },
+    {
+      "name": "The best contests in Canada. Updated daily since 2006.",
+      "sponsor": "Contestcanada",
+      "prize": "card valued at",
+      "close_date": "January 14, 2027",
+      "url": "https://www.contestcanada.net/2026/12/14/win-a-pair-of-cfl-2027-season-passes-no-frills-gift-card-esso-gas-card-valued-at-5000/",
+      "source_type": "seed",
+      "discovered": "2026-12-15 17:06:57"
+    },
+    {
+      "name": "Win a Nikon camera & lens package valued at $2,339",
+      "sponsor": "Curiocitycanada",
+      "prize": "package valued at",
+      "close_date": "December 9, 2026",
+      "url": "https://www.instagram.com/curiocitycanada/p/Dga5XC5DQ0c/",
+      "source_type": "seed",
+      "discovered": "2026-12-15 17:06:57"
+    }
+  ],
   "metadata": {
     "source": "contest-scout keyword + seed discovery",
     "includes_keyword_discovery": true,
