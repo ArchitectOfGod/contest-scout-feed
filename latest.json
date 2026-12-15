@@ -1,36 +1,108 @@
 {
-  "last_updated": "2026-12-15T12:07:06.686918Z",
-  "total_contests": 3,
-  "eligible_contests": 3,
+  "last_updated": "2026-12-15T17:59:47.247777Z",
+  "total_contests": 11,
+  "eligible_contests": 11,
   "keyword_discovery_count": 0,
-  "seed_site_count": 3,
+  "seed_site_count": 11,
   "contests": [
     {
-      "name": "Win 1 of 130 Vaseline prize packs valued at $80",
-      "sponsor": "Vaselinebrandca",
-      "prize": "Vaseline prize packs valued at $80",
-      "close_date": "December 14, 2026",
-      "url": "https://www.instagram.com/vaselinebrandca/reel/DgadwW8xz80/",
+      "name": "Win a 1-year supply of Kruger products valued at $800",
+      "sponsor": "Mykrugerproducts",
+      "prize": "year supply of Kruger products valued at $800",
+      "close_date": "December 15, 2026",
+      "url": "https://mykrugerproducts.ca/en-ca/campaigns/win-products",
       "source_type": "seed",
-      "discovered": "2026-12-15 17:06:57"
+      "discovered": "2026-12-15 22:58:16"
     },
     {
-      "name": "The best contests in Canada. Updated daily since 2006.",
+      "name": "You can win a 4-night trip to beautiful Fiji, including flig",
+      "sponsor": "Travismathew",
+      "prize": "Prize valued at $8,291",
+      "close_date": "December 20, 2026",
+      "url": "https://travismathew.com/blogs/stories/2026-travismathew-x-intercontinental-fiji-holiday-sweepstakes",
+      "source_type": "seed",
+      "discovered": "2026-12-15 22:58:16"
+    },
+    {
+      "name": "The top prize is a Spark Level-2 EV Charger plus a $100 Star",
       "sponsor": "Contestcanada",
-      "prize": "card valued at",
-      "close_date": "January 14, 2027",
-      "url": "https://www.contestcanada.net/2026/12/14/win-a-pair-of-cfl-2027-season-passes-no-frills-gift-card-esso-gas-card-valued-at-5000/",
+      "prize": "Prize valued at $100",
+      "close_date": "January 2, 2027",
+      "url": "https://www.contestcanada.net/2026/12/12/win-1-of-2-level-2-ev-chargers-valued-at-549/",
       "source_type": "seed",
-      "discovered": "2026-12-15 17:06:57"
+      "discovered": "2026-12-15 22:58:16"
     },
     {
-      "name": "Win a Nikon camera & lens package valued at $2,339",
-      "sponsor": "Curiocitycanada",
-      "prize": "package valued at",
-      "close_date": "December 9, 2026",
-      "url": "https://www.instagram.com/curiocitycanada/p/Dga5XC5DQ0c/",
+      "name": "It\u2019s the 14th annual Christmas Giveaway from GeniusCash and",
+      "sponsor": "Contestcanada",
+      "prize": "You can get up to 60 entries in total valued at $50.",
+      "close_date": "December 16, 2026",
+      "url": "https://www.contestcanada.net/2026/11/18/win-1-of-5-cash-prizes-in-the-huge-1000-christmas-giveaway-2026/",
       "source_type": "seed",
-      "discovered": "2026-12-15 17:06:57"
+      "discovered": "2026-12-15 22:58:16"
+    },
+    {
+      "name": "There are 2 ways to enter this contest:",
+      "sponsor": "Contestcanada",
+      "prize": "Prize valued at $27,000",
+      "close_date": "December 31, 2026",
+      "url": "https://www.contestcanada.net/2026/12/13/win-1-of-2-2-night-trips-to-los-angeles-with-flights-hotel-cash-2027-grammy-awards-tickets-valued-at-27000/comment-page-1/#comment-1013979",
+      "source_type": "seed",
+      "discovered": "2026-12-15 22:58:16"
+    },
+    {
+      "name": "Win an assortment of gift cards valued at $1,000",
+      "sponsor": "Thedrive",
+      "prize": "Win an assortment of gift cards valued at $1,000",
+      "close_date": "December 15, 2026",
+      "url": "https://thedrive.ca/winbig/",
+      "source_type": "seed",
+      "discovered": "2026-12-15 22:58:16"
+    },
+    {
+      "name": "Win 1 of 27 pairs of New Year\u2019s Eve tickets in Toronto, valued at $150",
+      "sponsor": "Chch",
+      "prize": "December 15 valued at $150",
+      "close_date": "December 15, 2026",
+      "url": "https://www.chch.com/contest/the-countdown-tickets/",
+      "source_type": "seed",
+      "discovered": "2026-12-15 22:58:12"
+    },
+    {
+      "name": "Win a Made4 snow thrower valued at $1,800",
+      "sponsor": "Ctvnews",
+      "prize": "Win a Made4 snow thrower valued at $1,800",
+      "close_date": "December 15, 2026",
+      "url": "https://www.ctvnews.ca/atlantic/contest-four/",
+      "source_type": "seed",
+      "discovered": "2026-12-15 22:58:11"
+    },
+    {
+      "name": "There are multiple research panels available to Canadians th",
+      "sponsor": "Contestcanada",
+      "prize": "Those are the r valued at $100",
+      "close_date": "January 14, 2027",
+      "url": "https://www.contestcanada.net/2025/03/15/complete-surveys-and-win-cash-prizes/",
+      "source_type": "seed",
+      "discovered": "2026-12-15 22:58:11"
+    },
+    {
+      "name": "Win an Ion Fishing prize pack valued at $1,000",
+      "sponsor": "Thefishinhole",
+      "prize": "Win an Ion Fishing prize pack valued at $1,000",
+      "close_date": "December 15, 2026",
+      "url": "https://thefishinhole.com/monthly-fishing-contest/",
+      "source_type": "seed",
+      "discovered": "2026-12-15 22:58:11"
+    },
+    {
+      "name": "Win a Vistek gift card valued at $2,000",
+      "sponsor": "Vistek",
+      "prize": "Win a Vistek gift card valued at $2,000",
+      "close_date": "December 15, 2026",
+      "url": "https://www.vistek.ca/sales/vistek-enews-giftcard-giveaway",
+      "source_type": "seed",
+      "discovered": "2026-12-15 22:58:10"
     }
   ],
   "metadata": {
